@@ -9,5 +9,5 @@ body{
   width:min(100vw,100vh*(16/9));
   height:min(100vw*(9/16),100vh);
   margin:auto;
-  background-color:#00001f;
+  background-color:white;
 }
